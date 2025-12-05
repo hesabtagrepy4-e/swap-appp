@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SwapIt",
+  "description": "A peer-to-peer bartering community app powered by AI to help users exchange goods sustainably.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
